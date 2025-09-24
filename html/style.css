@@ -1,0 +1,764 @@
+* {
+  margin: 0px;
+  padding: 0px;
+}
+body{
+  background-color: #f3f0e9;
+}
+header {
+  width: 100%;
+  display: flex;
+  background-color: white;
+  color: white;
+  position: sticky;
+  top: 0px;
+  z-index: 100;
+}
+.header_1 {
+  width: 15%;
+  padding: 25px;
+}
+.firsticons {
+  display: flex;
+  gap: 10px;
+  padding: 5px 5px;
+}
+.header_2 {
+  width: 85%;
+}
+.head_div1 {
+  background-color: #eb0029;
+  display: flex;
+  justify-content: space-between;
+}
+.header_3 {
+  display: flex;
+  background-color: #010f1c;
+  justify-content: space-between;
+  padding: 20px 30px;
+  color: white;
+}
+.lyt {
+  display: flex;
+  gap: 20px;
+  color: white;
+}
+.tools {
+  display: flex;
+  gap: 20px;
+  color: rgba(127, 255, 212, 0.795);
+}
+.head_div1 {
+  padding: 10px;
+}
+.bgimg {
+  background-size: cover;
+}
+/* section2 */
+
+.section1 {
+  background-image: url(https://t3.ftcdn.net/jpg/01/34/11/58/360_F_134115811_zDBMdIni0jDuAMVpFsovAK9H3xUcrTMg.jpg);
+  background-size: cover;
+  background-repeat: no-repeat;
+}
+.div_1 {
+  font-size: 20px;
+  color: #eb0029;
+  padding-top: 70px;
+  padding-left: 70px;
+}
+.div_2 {
+  color: white;
+  padding: 150px 100px;
+  padding-top: 50px;
+  font-size: 50px;
+}
+.div_3 button {
+  color: white;
+  background-color: #eb0420;
+  line-height: 20px;
+}
+/* section3 */
+.tit_1 {
+  text-align: center;
+  color: #fa974e;
+}
+.tit_2 {
+  text-align: center;
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+  font-size: 20px;
+  font-weight: 700;
+  line-height: 50px;
+}
+.section2 {
+  background-color: #f3f0e9;
+  padding: 60px 120px;
+}
+.main_div {
+  display: flex;
+  gap: 40px;
+}
+.out {
+  background: linear-gradient(#f4f1ea 50%, white 50%);
+  border: 1px solid white;
+  padding: 30px;
+  border-radius: 50px;
+}
+.img_1 {
+  /* border: 1px dashed red; */
+  /* border-radius: 50%; */
+  /* animation-duration: 1s;
+  animation-iteration-count: infinite;
+  position: relative;
+  animation-name: border_rotate; */
+  z-index: 1;
+}
+.img_1 img {
+  padding: 3px;
+}
+
+/* @keyframes border_rotate {
+  0% {
+    transform: rotate(180deg);
+  }
+} */
+
+.reg_1 {
+  text-align: center;
+  line-height: 50px;
+  color: #7d8490;
+}
+.rs {
+  text-align: center;
+  color: red;
+}
+.menu_1 {
+  text-align: center;
+  line-height: 30px;
+}
+/* section 3 */
+
+.sub_1 {
+  color: #eb0420;
+  /* padding-top: 50px;
+  padding-left: 30px; */
+  margin-top: 40px;
+}
+.sub_2 {
+  color: white;
+  font-size: 20px;
+  margin-top: 10px;
+  /* padding: 50px; */
+  /* margin-bottom: 20%; */
+}
+.sub_3 {
+  color: #fc791a;
+  margin-top: 10px;
+  /* margin-left: 20%; */
+}
+.ord_1 button {
+  background-color: #eb0420;
+  color: white;
+  margin-right: 60px;
+  margin-top: 20px;
+  font-size: 15px;
+}
+.ord_1 button:hover {
+  background-color: rgb(2, 2, 16);
+}
+.section3 {
+  display: flex;
+}
+.sec3_card1 {
+  background-image: url(https://gramentheme.com/html/fresheat/assets/img/bg/offerBG1_1.jpg);
+  display: flex;
+}
+.div_one {
+  width: 60%;
+  margin-left: 20px;
+  padding: 30px;
+}
+.div_sec {
+  width: 40%;
+  margin: auto 0px auto 0px;
+}
+.div_sec img {
+  width: 100%;
+  margin-top: 50px;
+  margin-right: 80px;
+}
+.section3 {
+  display: flex;
+  gap: 20px;
+  padding: 60px;
+  background-color: #f4f1ea;
+}
+/* section 4 */
+.abo_1 {
+  text-align: center;
+  padding: 80px;
+}
+.abo_1 span {
+  color: #fc791a;
+  line-height: 20px;
+}
+.hed_1 {
+  font-size: 40px;
+  font-weight: 600;
+  line-height: 50px;
+  margin-bottom: 20px;
+}
+.para {
+  color: #5c6574;
+}
+.ord button {
+  background-color: #eb0029;
+  line-height: 40px;
+  margin-top: 50px;
+  color: white;
+}
+.ord button:hover {
+  background-color: #fc791a;
+  transition: 2s;
+}
+/* section 5 */
+.pg_1 {
+  text-align: center;
+  color: #fc791a;
+}
+.pg_2 {
+  text-align: center;
+  font-size: 40px;
+  font-weight: bold;
+}
+.p_1 {
+  color: rgb(210, 135, 135);
+}
+.rupee {
+  color: red;
+  font-weight: bold;
+}
+.card_main {
+  display: flex;
+  gap: 60px;
+}
+.sub {
+  border: 1px solid white;
+  background-color: white;
+  border-radius: 10px;
+  padding: 5px 5px;
+  display: flex;
+}
+.section5 {
+  padding: 30px;
+  background-color: #f4f1ea;
+}
+
+.card_main {
+  /* padding: 150px; */
+  /* padding-right:70px; */
+  display: flex;
+  gap: 25px;
+  justify-content: space-around;
+}
+.content {
+  text-align: center;
+  line-height: 30px;
+}
+.subcard {
+  padding: 40px;
+  margin-top: 5px;
+}
+.sub:hover {
+  background-image: url(https://images.rawpixel.com/image_800/czNmcy1wcml2YXRlL3Jhd3BpeGVsX2ltYWdlcy93ZWJzaXRlX2NvbnRlbnQvbHIvdjEwMTYtYy0wOF8xLWtzaDZtemEzLmpwZw.jpg);
+}
+.icons {
+  line-height: 10px;
+  padding-bottom: -20px;
+  /* text-align: end; */
+  /* padding: 10px; */
+}
+.cont_div {
+  padding: 0px 0px 0px 30px;
+}
+.sub_i {
+  transform: translateY(40px);
+}
+.sub:hover .icons .sub_i i {
+  visibility: visible;
+  transform: translateY(-30px);
+  transition: 1s;
+}
+.heart i {
+  padding: 10px;
+  background-color: red;
+  border-radius: 50%;
+}
+.frst_i i,
+.secd_i i {
+  visibility: hidden;
+  padding: 10px;
+  background-color: white;
+  border-radius: 50px;
+}
+/* section6 */
+.section6 {
+  background-image: url(https://gramentheme.com/html/fresheat/assets/img/bg/ctaBG1_1.jpg);
+  background-size: cover;
+}
+.des {
+  padding: 70px;
+  line-height: 60px;
+  width: 50%;
+}
+.piza {
+  width: 50%;
+}
+.piza img {
+  width: 90%;
+  padding: 70px 90px 0px 0px;
+  margin-top: 40px;
+}
+.dev_1 {
+  color: #eb0029;
+}
+.dev_2 {
+  color: white;
+  font-size: 40px;
+}
+.tot_dev {
+  display: flex;
+  justify-content: space-evenly;
+}
+.dev_3 {
+  color: #fc791a;
+}
+.btn button {
+  background-color: #eb0420;
+  color: white;
+  padding: 10px;
+}
+/* section 7 */
+.section7 {
+  background-color: #f4f1ea;
+  padding: 90px;
+}
+.secmain {
+  text-align: center;
+  padding: 30px;
+  background-color: white;
+}
+.hd_1 {
+  color: #fc791a;
+}
+.hd_2 {
+  font-size: 40px;
+  padding: 20px;
+}
+.sub_row {
+  display: flex;
+  justify-content: center;
+  padding: 20px;
+  /* justify-content: space-around; */
+}
+.submain {
+  display: flex;
+  gap: 15px;
+  border-right: 1px dashed black;
+  padding: 0px 20px 0px 20px;
+}
+.subtitle {
+  margin: 7px 0px 7px 0px;
+  font-size: 25px;
+}
+.line {
+  padding: 50px;
+  background-color: white;
+}
+/* section 8 */
+.list_main {
+  width: 100%;
+  display: flex;
+  gap: 20px;
+  padding: 30px;
+  background-color: white;
+}
+.food {
+  padding: 10px;
+  margin-right: 60px;
+}
+.rate {
+  padding: 25px;
+}
+.parh {
+  color: #e5ae86;
+}
+.sec8 {
+  display: flex;
+}
+.sec8_1 {
+  display: flex;
+}
+.sec8_2 {
+  display: flex;
+}
+.sec8_3 {
+  display: flex;
+}
+.sec8_4 {
+  display: flex;
+}
+.section9 {
+  font-size: 100px;
+  transition: 1s;
+  background-color: #f4f1ea;
+}
+.mar {
+  color: #c4c2c0;
+}
+/* section 10 */
+.section10 {
+  width: 100%;
+  background-image: url(https://gramentheme.com/html/fresheat/assets/img/bg/timerBg.png);
+  background-size: cover;
+  overflow: hidden;
+}
+
+.sec10 {
+  width: 50%;
+  padding-top: 30px;
+}
+.hdg {
+  color: #fc791a;
+  text-align: center;
+}
+.sec10_main {
+  display: flex;
+  gap: 30px;
+}
+.sec10_1 {
+  width: 50%;
+  overflow: hidden;
+  margin: 0px 100px auto 100px;
+  background: rgba(49, 50, 49, 0.631);
+  line-height: 40px;
+  padding: 20px 20px 20px 30px;
+}
+.hd {
+  color: white;
+  text-align: center;
+}
+.time {
+  display: flex;
+  gap: 50px;
+  color: white;
+  /* margin-top: 20px; */
+}
+.hrs,
+.mins,
+.days,
+.sec {
+  overflow: hidden;
+  border: 1px solid white;
+  background-color: #fc791a;
+  padding: 10px;
+  text-align: center;
+}
+.ord11 button {
+  background: red;
+  color: white;
+  padding: 10px;
+  margin-top: 40px;
+}
+.ord11 {
+  text-align: center;
+}
+
+/* section11 */
+.sec11_main{
+  background-color: #f4f1ea;
+  padding: 40px;
+  position: relative;
+}
+
+.sec11_hd {
+  text-align: center;
+  margin-top:100px;
+  }
+  .sec11_hed{
+    font-size: 50px;
+  }
+
+.nme{
+  padding:110px 30px 0px 30px;
+}
+.pos{
+  padding-bottom: 40px;
+}
+
+.chefe_list {
+  display: flex;
+  gap: 33%;
+}
+
+.name_chef {
+  text-align: center;
+  background-color: blue;
+  border-radius: 50px 50px 0px 0px;
+  position: absolute;
+  z-index: 1;
+  margin-top: 200px;
+  width: 25%;
+}
+.chef_img {
+  position: absolute;
+  z-index: 2;
+  margin-left: 18px;
+  width: 22%;
+}
+.chef_img img{
+  width: 100%;
+}
+.share {
+  position: absolute;
+  z-index: 3;
+  margin: 270px 0px 0px 110px;
+  display:flex;
+}
+.share i{
+  padding: 10px;
+  background-color: orange;
+  border-radius: 50%;
+}
+.fab,.ind{
+  visibility: hidden;
+}
+ .share:hover .fab{
+  visibility: visible;
+  transition: 3s;
+  
+ }
+ .share:hover .ind{
+  visibility: visible;
+  transition: 3s;
+
+ }
+ .chefe_list{
+  padding:20px 30px 20px 100px;
+  overflow: hidden;
+ }
+ /* section 12 */
+ .marq{
+  display: inline;
+  margin-left: 150px;
+ }
+/* section 13 */
+
+.section13{
+  background-color: black;
+}
+.bgimgs{
+  display:flex ;
+}
+.img2{
+  width:50%;
+  padding:250px;
+overflow: hidden;
+}
+.sec13_hds{
+  color:#f4f1ea
+}
+.rating{
+  background-color: white;
+  display: flex;
+  gap: 30px;
+  width: 25%;
+  border-radius: 30px;
+  }
+.sym img{
+  margin-left: 140px;
+  
+}
+.cmt{
+  font-size:25px;
+}
+.img_rate img{
+  border-radius: 50%;
+  
+}
+.rate_main{
+  position: absolute;
+  background-color: white;
+  z-index: 3;
+  margin-left: 660px;
+  margin-top:280px;
+  padding: 50px;
+}
+.sec13_hds{
+  position: absolute;
+  z-index: 2;
+  text-align: center;
+  margin-left:700px;
+  margin-top:150px ;
+  color:black;
+  font-size: 25px;
+  
+}
+.bgimgs{
+  position:absolute;
+  z-index: 1;
+}
+.nme_rate{
+  padding: 10px;
+  padding-left:10px ;
+}
+.scrol h1{
+  color:black;
+  font-size: 70px;
+  margin-top: 20px;
+}
+.admins{
+  display: flex;
+  gap:90px;
+  padding-top: 20px;
+}
+.main_admin{
+  background-color: white;
+  line-height: 30px;
+  padding: 20px;
+  overflow: hidden;
+  
+}
+.dte {
+  background-color: red;
+  padding:8px;
+}
+.whole{
+display: flex;
+gap:80px;
+padding: 30px;
+}
+.sec14_hed{
+  text-align: center;
+}
+.rd{
+  margin-top: 10px;
+}
+.admin_tit{
+  margin-top: 15px;
+}
+/* section footer */
+.footer_first{
+  display: flex;
+  gap: 190px;
+  padding: 30px;
+  background-color: #fc791a;
+  color: white;
+  border-radius: 20px;
+
+}
+.loc,.email,.call{
+  display: flex;
+  gap: 5px;
+}
+.loc_icon,.emb_icon,.call_icon{
+  font-size: 20px;
+  padding: 20px;
+  margin: auto 0px auto 0px;
+  color: orange;
+  background-color: white;
+  border-radius: 50%;
+}
+.footer{
+  padding: 50px;
+  background-color: black;
+}
+.para_ft{
+  color: white;
+}
+.ft_icon{
+  display: flex;
+  gap: 20px;
+  color: white;
+}
+.ft_icon i{
+  border: 1px solid white;
+padding: 10px;
+margin-top: 40px;
+}
+.logo{
+  margin-top:20px;
+}
+.para_ft{
+  margin-top:20px;
+  font-size:20px;
+}
+.qck{
+  color: white;
+}
+
+.dec_line{
+  display: flex;
+  gap: 10px;
+  margin-top: 10px;
+}
+.org_line{
+  border: 2px solid orange;
+  width: 30px;
+}
+.whi_line{
+  border: 2px solid white;
+  width:60px;
+}
+.icons_ft i{
+  margin-right:10px;
+}
+.icons_ft{
+  padding: 20px;
+  line-height: 50px;
+  font-size: 18px;
+}
+.footer_secnd{
+  display: flex;
+  gap: 130px;
+  width: 100%;
+  
+  
+}
+.qck{
+  margin-top: 15px;
+}
+
+.ft_check span{
+padding:2px;
+}
+.last{
+
+  background-color: #eb0029;
+  color: white;
+}
+
+
+
+.lst{
+  display:flex;
+  gap: 20px;
+  padding: 30px;
+  font-size:20px;
+  justify-content: space-between;
+}
+.terms h4{
+  margin-left: 600px;
+  border: 1px solid white;
+  padding: 10px;
+}
+.pp_ft h4{
+  border: 1px solid white;
+  padding: 10px;
+
+}
+.app_lst{
+  padding: 10px;
+}
+
+
